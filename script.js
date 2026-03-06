@@ -56,7 +56,19 @@ const fs = require("fs")
 //     if(err) throw err;
 // })
 
-fs.writeFile(path.join(__dirname, "api","api.txt"), "User name: Adil", (err) => {
+// fs.writeFile(path.join(__dirname, "api","api.txt"), "User name: Adil", (err) => {
+//     if(err) throw err;
+// })
+
+
+// fs.appendFile(path.join(__dirname, "api","api.txt"), "\n User name: Abubacker", (err) => {
+//     if(err) throw err;
+// })
+
+fs.readFile(path.join(__dirname, "api","api.txt"), "utf8", (err, data) => {
     if(err) throw err;
+
+    console.log(data)
 })
+
 // console.log(fs)
